@@ -1,0 +1,20 @@
+{
+  "format": "918.compute-alphabet",
+  "version": 1,
+  "entry": "Κ",
+  "definitions": {
+    "Κ": {
+      "kind": "expr",
+      "source": "(λ (α β) [(Ρ (head α) (head β)) (Ρ (head α) (head (tail β))) (Ρ (head (tail α)) (head β)) (Ρ (head (tail α)) (head (tail β)))])",
+      "meta": {}
+    },
+    "Ρ": {
+      "kind": "expr",
+      "source": "(λ (α β) [(× (head α) (head β)) (× (head α) (head (tail β))) (× (head (tail α)) (head β)) (× (head (tail α)) (head (tail β)))])",
+      "meta": {}
+    }
+  },
+  "meta": {
+    "project": "GlyphMatics"
+  }
+}
