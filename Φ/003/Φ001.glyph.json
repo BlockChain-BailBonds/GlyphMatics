@@ -1,0 +1,15 @@
+{
+  "format": "918.compute-alphabet",
+  "version": 1,
+  "entry": "Σχ",
+  "definitions": {
+    "Σχ": {
+      "kind": "expr",
+      "source": "(λ (g a b) (ℳ (λ (row) (ℳ (λ (v) (if (= v a) b (if (= v b) a v))) row)) g))",
+      "meta": {}
+    }
+  },
+  "meta": {
+    "project": "GlyphMatics"
+  }
+}

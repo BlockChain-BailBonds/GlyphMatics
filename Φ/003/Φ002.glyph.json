@@ -1,0 +1,15 @@
+{
+  "format": "918.compute-alphabet",
+  "version": 1,
+  "entry": "Φ",
+  "definitions": {
+    "Φ": {
+      "kind": "expr",
+      "source": "(λ (g r) (ℳ (λ (row) (ℳ (λ (x) (* x r)) row)) g))",
+      "meta": {}
+    }
+  },
+  "meta": {
+    "project": "GlyphMatics"
+  }
+}
